@@ -40,7 +40,7 @@ export function ClickSpark({
       .getPropertyValue("--accent")
       .trim();
 
-    const sparkColor = color || cssColor || "#c2c5cb";
+    const sparkColor = color || cssColor || "#60a5fa";
 
     const sparks: Spark[] = [];
     let frame: number | null = null;

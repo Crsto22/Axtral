@@ -8,7 +8,16 @@
   --color-line: var(--line);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-secondary: var(--accent-secondary);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-glow: var(--accent-glow);
+  --color-grid: var(--grid);
+  --color-bg-deep: var(--bg-deep);
+  --color-glow: var(--glow);
+  --color-surface-top: var(--surface-top);
+  --color-surface-bottom: var(--surface-bottom);
 
   --font-sans: var(--font-inter);
   --font-display: var(--font-anton);
@@ -22,14 +31,28 @@
 :root {
   color-scheme: dark;
 
-  --background: #08080a;
-  --foreground: #f2efe7;
-  --surface: #0e0e11;
-  --surface-strong: #16161a;
-  --line: rgba(242, 239, 231, 0.14);
-  --muted: #9b998f;
-  --accent: #c2c5cb;
-  --accent-soft: rgba(194, 197, 203, 0.14);
+  /* Azul cobalto */
+  --accent: #2563eb;
+  --accent-light: #60a5fa;
+  --accent-deep: #1d4ed8;
+  --accent-secondary: #22d3ee;
+  --accent-glow: rgba(37, 99, 235, 0.6);
+  --accent-soft: rgba(37, 99, 235, 0.18);
+
+  /* Fondo oscuro */
+  --bg: #05070f;
+  --bg-deep: #03040a;
+  --glow: #0a1f5c;
+  --surface-top: #1c1c21;
+  --surface-bottom: #121216;
+
+  --background: var(--bg);
+  --foreground: #eef2ff;
+  --surface: var(--surface-bottom);
+  --surface-strong: var(--surface-top);
+  --line: rgba(96, 165, 250, 0.14);
+  --muted: #8e9ab8;
+  --grid: rgba(37, 99, 235, 0.18);
 }
 
 @layer base {
@@ -89,13 +112,13 @@ html.lenis body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2a2a30;
+  background: #16233f;
   border: 3px solid var(--background);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3a3a42;
+  background: var(--accent-deep);
 }
 
 /* Atmosphere */
@@ -103,27 +126,32 @@ html.lenis body {
   background:
     radial-gradient(
       ellipse 70% 55% at 62% 8%,
-      rgba(194, 197, 203, 0.22),
+      rgba(37, 99, 235, 0.32),
       transparent 62%
     ),
     radial-gradient(
       ellipse 50% 60% at 15% 90%,
-      rgba(242, 239, 231, 0.05),
+      rgba(34, 211, 238, 0.09),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 80% 70% at 50% 0%,
+      var(--glow),
       transparent 70%
     );
 }
 
 .grid-lines {
   background-image:
-    linear-gradient(to right, var(--line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: linear-gradient(to bottom, black, transparent 72%);
 }
 
 .hero-watermark {
   color: transparent;
-  -webkit-text-stroke: 1px rgba(242, 239, 231, 0.1);
+  -webkit-text-stroke: 1px rgba(96, 165, 250, 0.16);
 }
 
 /* Promises */
@@ -142,7 +170,7 @@ html.lenis body {
   height: 55%;
   background: radial-gradient(
     circle,
-    rgba(194, 197, 203, 0.36),
+    rgba(37, 99, 235, 0.38),
     transparent 68%
   );
   animation: smoke-a 20s ease-in-out infinite alternate;
@@ -155,7 +183,7 @@ html.lenis body {
   height: 54%;
   background: radial-gradient(
     circle,
-    rgba(242, 239, 231, 0.2),
+    rgba(34, 211, 238, 0.18),
     transparent 70%
   );
   animation: smoke-b 26s ease-in-out infinite alternate;
@@ -168,7 +196,7 @@ html.lenis body {
   height: 46%;
   background: radial-gradient(
     circle,
-    rgba(194, 197, 203, 0.3),
+    rgba(29, 78, 216, 0.34),
     transparent 70%
   );
   animation: smoke-c 23s ease-in-out infinite alternate;
@@ -201,11 +229,11 @@ html.lenis body {
     ),
     linear-gradient(
       112deg,
-      #efefea 0%,
-      #c6c6c0 28%,
-      #edede8 50%,
-      #ababa5 76%,
-      #dcdcd7 100%
+      #eaf0ff 0%,
+      #b9c8ec 28%,
+      #e4ecff 50%,
+      #93a6d1 76%,
+      #cfdbf7 100%
     );
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.75),
@@ -221,11 +249,11 @@ html.lenis body {
     ),
     linear-gradient(
       112deg,
-      #e6e7ea 0%,
-      #b2b6bd 30%,
-      #d6d8dc 54%,
-      #9a9ea5 80%,
-      #c2c5cb 100%
+      #dfe8ff 0%,
+      #a9b9dd 30%,
+      #cfdafa 54%,
+      #8f9fc8 80%,
+      #b6c5e8 100%
     );
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.5),
@@ -488,7 +516,7 @@ html.lenis body {
 
 .faq-range {
   height: 4px;
-  accent-color: #0b0b0c;
+  accent-color: var(--accent);
   cursor: pointer;
 }
 
@@ -605,7 +633,7 @@ html.lenis body {
 
 .pricing-paper {
   background:
-    radial-gradient(120% 100% at 12% 8%, #ffffff 0%, #f4f1e9 48%, #e9e5db 100%);
+    radial-gradient(120% 100% at 12% 8%, #ffffff 0%, #eef3ff 48%, #dbe4f7 100%);
   color: var(--background);
 }
 
@@ -635,7 +663,7 @@ html.lenis body {
     ),
     radial-gradient(
       ellipse 40% 50% at 8% 100%,
-      rgba(194, 197, 203, 0.08),
+      rgba(37, 99, 235, 0.22),
       transparent 70%
     );
   filter: blur(10px);
@@ -718,7 +746,7 @@ html.lenis body {
       rgba(255, 255, 255, 0.65),
       transparent 52%
     ),
-    linear-gradient(160deg, #e9e5dc 0%, #d1ccc1 100%);
+    linear-gradient(160deg, #e6edfb 0%, #c6d3ea 100%);
 }
 
 .testimonial-grid {
@@ -751,7 +779,7 @@ html.lenis body {
     ),
     radial-gradient(
       ellipse at 40% 92%,
-      rgba(194, 197, 203, 0.22),
+      rgba(37, 99, 235, 0.26),
       transparent 52%
     ),
     conic-gradient(

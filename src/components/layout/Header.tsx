@@ -83,7 +83,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <a
               href="#contacto"
-              className="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-background transition-colors hover:bg-[#dadde2] md:inline-flex"
+              className="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-background transition-colors hover:bg-[#3b82f6] md:inline-flex"
             >
               {site.ctas.quote}
               <ArrowUpRight className="size-3.5" />

@@ -68,7 +68,7 @@ export function ChromeBadge({
 
       <span
         aria-hidden="true"
-        className="h-0.5 w-7 shrink-0 bg-gradient-to-r from-[#cecec8] to-accent"
+        className="h-0.5 w-7 shrink-0 bg-gradient-to-r from-[#cfdbf7] to-accent"
       />
 
       <span className="chrome-index relative inline-flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-full">

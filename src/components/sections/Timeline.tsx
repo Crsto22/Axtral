@@ -148,13 +148,13 @@ export function Timeline() {
           </div>
 
           <div className="absolute inset-0 bg-gradient-to-b from-background via-background/50 to-background" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_62%,transparent_15%,rgba(8,8,10,0.82)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_68%_45%,rgba(194,197,203,0.12),transparent_55%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_62%,transparent_15%,rgba(3,4,10,0.86)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_68%_45%,rgba(37,99,235,0.2),transparent_55%)]" />
 
           <div
             ref={aura}
             aria-hidden="true"
-            className="pointer-events-none absolute top-[62%] z-10 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(194,197,203,0.18),transparent_65%)] blur-3xl"
+            className="pointer-events-none absolute top-[62%] z-10 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.24),transparent_65%)] blur-3xl"
             style={{ left: "10%" }}
           />
 
@@ -192,7 +192,7 @@ export function Timeline() {
                 />
                 <span
                   ref={tip}
-                  className="absolute top-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground shadow-[0_0_18px_rgba(242,239,231,0.9)]"
+                  className="absolute top-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground shadow-[0_0_18px_rgba(96,165,250,0.9)]"
                   style={{ left: "0%" }}
                 />
               </div>
@@ -210,7 +210,7 @@ export function Timeline() {
                       className={cx(
                         "absolute left-0 top-[62%] z-30 flex size-10 -translate-y-1/2 items-center justify-center rounded-full border font-mono text-[9px] transition-all duration-500",
                         isActive
-                          ? "border-accent bg-background text-accent shadow-[0_0_34px_rgba(194,197,203,0.35)]"
+                          ? "border-accent bg-background text-accent shadow-[0_0_34px_rgba(37,99,235,0.45)]"
                           : index < active
                             ? "border-foreground/25 bg-foreground/[0.06] text-foreground/65"
                             : "border-line bg-background/50 text-muted/55",

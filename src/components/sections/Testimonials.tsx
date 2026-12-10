@@ -46,7 +46,7 @@ export function Testimonials() {
   return (
     <section
       id="testimonios"
-      className="testimonials relative overflow-hidden border-t border-line bg-[linear-gradient(180deg,#f2efe7_0%,#e9e5dc_42%,#d8d4ca_62%,#08080a_100%)] text-background"
+      className="testimonials relative overflow-hidden border-t border-line bg-[linear-gradient(180deg,#eef3ff_0%,#e2e9f8_42%,#c9d6ef_62%,#05070f_100%)] text-background"
     >
       <div
         aria-hidden="true"
@@ -83,10 +83,10 @@ export function Testimonials() {
 
         <div className="mt-4 grid items-stretch gap-6 pb-24 lg:grid-cols-[0.7fr_1.3fr]">
           <Reveal className="h-full">
-            <div className="relative flex h-full min-h-[500px] flex-col justify-between overflow-hidden rounded-[26px] bg-[#0b0b0c] p-7 text-foreground">
+            <div className="relative flex h-full min-h-[500px] flex-col justify-between overflow-hidden rounded-[26px] bg-[#05070f] p-7 text-foreground">
               <div className="stats-smoke pointer-events-none absolute inset-0" />
-              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_25%_18%,rgba(194,197,203,0.2),transparent_60%)]" />
-              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_85%,rgba(242,239,231,0.06),transparent_55%)]" />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_25%_18%,rgba(37,99,235,0.26),transparent_60%)]" />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_85%,rgba(96,165,250,0.08),transparent_55%)]" />
 
               <div className="relative space-y-8">
                 {site.testimonialStats.map((stat) => (
@@ -136,7 +136,7 @@ export function Testimonials() {
               <div key={active} className="testimonial-card-in relative flex flex-1 flex-col">
                 <div className="px-5 pt-4">
                   <div className="relative mx-auto w-full max-w-[560px]">
-                    <div className="relative overflow-hidden rounded-t-[14px] border border-background/25 bg-[#0b0b0c] p-[5px] shadow-[0_28px_60px_-28px_rgba(0,0,0,0.45)]">
+                    <div className="relative overflow-hidden rounded-t-[14px] border border-background/25 bg-[#05070f] p-[5px] shadow-[0_28px_60px_-28px_rgba(0,0,0,0.45)]">
                       <div className="relative aspect-[16/10] overflow-hidden rounded-[9px] bg-background">
                         <Image
                           src={current.image}
@@ -149,7 +149,7 @@ export function Testimonials() {
                       </div>
                     </div>
 
-                    <div className="mx-auto h-2.5 w-[104%] -translate-x-[2%] rounded-b-xl bg-[linear-gradient(180deg,#d6d0c4,#b8b1a4)] shadow-[0_8px_20px_rgba(0,0,0,0.25)]" />
+                    <div className="mx-auto h-2.5 w-[104%] -translate-x-[2%] rounded-b-xl bg-[linear-gradient(180deg,#c9d6ef,#9fb0d0)] shadow-[0_8px_20px_rgba(0,0,0,0.25)]" />
                   </div>
                 </div>
 

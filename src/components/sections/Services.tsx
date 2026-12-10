@@ -55,7 +55,7 @@ function ServiceVisual({
             compact ? "size-[175px]" : "size-[290px] lg:size-[340px]",
           )}
         >
-          <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(194,197,203,0.26),transparent_65%)] blur-2xl" />
+          <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.32),transparent_65%)] blur-2xl" />
 
           <div className="service-icon-plate absolute inset-4 rounded-full border border-line/60" />
 
@@ -183,7 +183,7 @@ export function Services() {
       <div className="services-sticky">
         {/* Horizontal scroll version */}
         <div className="services-horizontal absolute inset-0 overflow-hidden">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_28%_52%,rgba(194,197,203,0.14),transparent_55%)]" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_28%_52%,rgba(37,99,235,0.2),transparent_55%)]" />
           <div className="pointer-events-none absolute inset-0 grid-lines opacity-15" />
 
           <div className="absolute inset-x-0 top-0 z-20 px-6 pt-28 lg:px-10">

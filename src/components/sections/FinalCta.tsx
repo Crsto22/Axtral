@@ -99,9 +99,9 @@ export function FinalCta() {
 
           <Reveal className="order-2 justify-self-center" delay={0.1}>
             <div className="final-phone relative mx-auto w-[250px] sm:w-[290px]">
-              <div className="rounded-[46px] bg-[linear-gradient(145deg,#4a4a4f,#0a0a0c_45%,#26262a)] p-[3px] shadow-[0_60px_140px_-40px_rgba(0,0,0,0.95)]">
-                <div className="overflow-hidden rounded-[43px] bg-[#08080a] p-[6px]">
-                  <div className="relative flex aspect-[9/19] w-full flex-col overflow-hidden rounded-[37px] bg-[#0b0b0c] px-5 pb-5 pt-12">
+              <div className="rounded-[46px] bg-[linear-gradient(145deg,#2c3a5c,#03040a_45%,#1b2742)] p-[3px] shadow-[0_60px_140px_-40px_rgba(0,0,0,0.95)]">
+                <div className="overflow-hidden rounded-[43px] bg-[#05070f] p-[6px]">
+                  <div className="relative flex aspect-[9/19] w-full flex-col overflow-hidden rounded-[37px] bg-[#05070f] px-5 pb-5 pt-12">
                     <div className="absolute left-1/2 top-3 h-5 w-24 -translate-x-1/2 rounded-full bg-black" />
 
                     <div className="flex aspect-square w-28 items-center justify-center rounded-[26px] bg-foreground">
@@ -191,7 +191,7 @@ export function FinalCta() {
                     >
                       <span
                         className={cx(
-                          "relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full border bg-[#0b0b0c] transition-colors duration-300",
+                          "relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full border bg-[#05070f] transition-colors duration-300",
                           active
                             ? "border-accent text-accent"
                             : "border-line text-muted/55",

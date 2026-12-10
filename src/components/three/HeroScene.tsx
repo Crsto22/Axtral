@@ -108,7 +108,7 @@ function Aurora() {
       uTime: { value: 0 },
       uResolution: { value: new THREE.Vector2(1, 1) },
       uPointer: { value: new THREE.Vector2(0, 0) },
-      uColor: { value: new THREE.Color("#c2c5cb") },
+      uColor: { value: new THREE.Color("#2563eb") },
     }),
     [],
   );
@@ -141,7 +141,7 @@ function Aurora() {
 function Particles({
   count = 1300,
   radius = [2.4, 6.4],
-  color = "#c2c5cb",
+  color = "#60a5fa",
   size = 4.2,
   opacity = 0.55,
   speed = 0.018,
@@ -239,7 +239,7 @@ export function HeroScene({ active = true }: { active?: boolean }) {
       <Particles
         count={450}
         radius={[1.6, 4.2]}
-        color="#ffffff"
+        color="#dbe7ff"
         size={2.8}
         opacity={0.3}
         speed={-0.012}

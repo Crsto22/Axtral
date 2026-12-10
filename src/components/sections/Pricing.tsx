@@ -115,7 +115,7 @@ export function Pricing() {
                 data-price-card
                 className="pricing-card w-full max-w-6xl rounded-[30px] bg-[linear-gradient(135deg,rgba(255,255,255,0.36),rgba(255,255,255,0.05)_36%,rgba(255,255,255,0.14))] p-[2px] shadow-[0_80px_180px_-60px_rgba(0,0,0,1)]"
               >
-                <div className="grid overflow-hidden rounded-[28px] bg-[#08080a] lg:min-h-[540px] lg:grid-cols-[1.05fr_0.95fr]">
+                <div className="grid overflow-hidden rounded-[28px] bg-[#05070f] lg:min-h-[540px] lg:grid-cols-[1.05fr_0.95fr]">
                   <div className="pricing-paper relative flex flex-col justify-between gap-10 overflow-hidden p-7 text-background lg:p-10">
                     <svg
                       aria-hidden="true"
@@ -173,7 +173,7 @@ export function Pricing() {
                     </div>
                   </div>
 
-                  <div className="relative flex flex-col justify-between gap-8 overflow-hidden bg-[radial-gradient(ellipse_at_50%_0%,#25252b_0%,#111114_45%,#0a0a0c_100%)] p-7 lg:p-10">
+                  <div className="relative flex flex-col justify-between gap-8 overflow-hidden bg-[radial-gradient(ellipse_at_50%_0%,#1c2742_0%,#101728_45%,#03040a_100%)] p-7 lg:p-10">
                     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_0%,rgba(255,255,255,0.09),transparent_45%)]" />
 
                     <div className="relative z-10">

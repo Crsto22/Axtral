@@ -12,8 +12,8 @@ type FaqItem = (typeof site.faqDeck)[number];
 
 const TONES: Record<string, string> = {
   cream: "bg-foreground text-background",
-  ink: "bg-[#0b0b0c] text-foreground",
-  grey: "bg-[#b9b9b4] text-background",
+  ink: "bg-[#05070f] text-foreground",
+  grey: "bg-[#60a5fa] text-background",
 };
 
 const QUOTE_PLANS = [
@@ -695,7 +695,7 @@ function Panel({ item, index }: { item: FaqItem; index: number }) {
         "faq-panel-shell faq-panel-in flex h-full flex-col rounded-[22px] p-5",
         light
           ? "bg-foreground text-background"
-          : "bg-[#0b0b0c] text-foreground",
+          : "bg-[#05070f] text-foreground",
       )}
     >
       <div className="flex items-center justify-between gap-4">
@@ -857,7 +857,7 @@ export function FaqDeck() {
       <div className="faq-sticky">
         {/* Desktop deck */}
         <div className="faq-desktop relative h-full overflow-hidden">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(194,197,203,0.12),transparent_55%)]" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(37,99,235,0.2),transparent_55%)]" />
           <div className="pointer-events-none absolute inset-0 grid-lines opacity-10" />
 
           <div className="relative mx-auto flex h-full max-w-[1600px] flex-col px-6 pt-24 lg:px-10">
